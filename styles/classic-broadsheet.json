@@ -1,0 +1,21 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"title": "Classic Broadsheet (Navy & Gold)",
+	"settings": {
+		"color": {
+			"palette": [
+				{ "slug": "base", "color": "#faf8f5", "name": "Base (Warm Newsprint)" },
+				{ "slug": "surface", "color": "#f1eee8", "name": "Surface" },
+				{ "slug": "surface-alt", "color": "#0d1b2a", "name": "Dark Broadsheet" },
+				{ "slug": "surface-card-dark", "color": "#16263b", "name": "Dark Card" },
+				{ "slug": "contrast", "color": "#1b263b", "name": "Contrast (Deep Navy)" },
+				{ "slug": "muted", "color": "#5c677d", "name": "Muted Metadata" },
+				{ "slug": "border", "color": "#dcd6cc", "name": "Hairline Border" },
+				{ "slug": "primary", "color": "#0d3b66", "name": "Primary (Broadsheet Navy)" },
+				{ "slug": "primary-dark", "color": "#082542", "name": "Primary Dark" },
+				{ "slug": "accent", "color": "#b07d2b", "name": "Accent (Editorial Gold)" }
+			]
+		}
+	}
+}

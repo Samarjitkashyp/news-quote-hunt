@@ -1,0 +1,190 @@
+# Copyright (C) 2026 Samarjit Kashyp
+# This file is distributed under the GNU General Public License v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: News Quote Hunt 2.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/news-block-theme\n"
+"POT-Creation-Date: 2026-12-24 21:30+0530\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: 2026-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"X-Domain: news-block-theme\n"
+
+#: functions.php
+msgid "Newsroom Sections"
+msgstr ""
+
+#: functions.php
+msgid "Professional news, magazine, and editorial Gutenberg layouts."
+msgstr ""
+
+#: functions.php
+msgid "Newsroom Headers & Footers"
+msgstr ""
+
+#: functions.php
+msgid "Editorial mastheads, breaking bars, and newsroom footers."
+msgstr ""
+
+#: patterns/header-masthead.php
+msgid "BREAKING"
+msgstr ""
+
+#: patterns/header-masthead.php
+msgid "Global Edition"
+msgstr ""
+
+#: patterns/header-masthead.php patterns/sidebar-newsroom.php patterns/search-results.php patterns/page-404.php
+msgid "Search"
+msgstr ""
+
+#: patterns/header-masthead.php patterns/page-404.php
+msgid "Search news..."
+msgstr ""
+
+#: patterns/footer-newsroom.php
+msgid "Independent journalism, breaking news, and in-depth analysis across global editions."
+msgstr ""
+
+#: patterns/footer-newsroom.php
+msgid "News Sections"
+msgstr ""
+
+#: patterns/footer-newsroom.php
+msgid "Company &amp; Editions"
+msgstr ""
+
+#: patterns/footer-newsroom.php
+msgid "All rights reserved. Powered by WordPress Block Theme."
+msgstr ""
+
+#: patterns/sidebar-newsroom.php
+msgid "Search News"
+msgstr ""
+
+#: patterns/sidebar-newsroom.php
+msgid "Search articles..."
+msgstr ""
+
+#: patterns/sidebar-newsroom.php
+msgid "Go"
+msgstr ""
+
+#: patterns/sidebar-newsroom.php
+msgid "Categories"
+msgstr ""
+
+#: patterns/sidebar-newsroom.php
+msgid "Latest Stories"
+msgstr ""
+
+#: patterns/news-hero-magazine.php
+msgid "Latest Wire"
+msgstr ""
+
+#: patterns/news-hero-magazine.php
+msgid "Read full story"
+msgstr ""
+
+#: patterns/news-hero-magazine.php
+msgid "Trending Now"
+msgstr ""
+
+#: patterns/news-spotlight-dark.php
+msgid "Special Reports &amp; In-Depth"
+msgstr ""
+
+#: patterns/news-grid-3-col.php
+msgid "Top Stories"
+msgstr ""
+
+#: patterns/front-page-feed.php
+msgid "More Latest News"
+msgstr ""
+
+#: patterns/front-page-feed.php patterns/archive-feed.php patterns/search-results.php
+msgid "Read more"
+msgstr ""
+
+#: patterns/single-article.php
+msgid "Topics: "
+msgstr ""
+
+#: patterns/single-article.php
+msgid "← Previous Story"
+msgstr ""
+
+#: patterns/single-article.php
+msgid "Next Story →"
+msgstr ""
+
+#: patterns/archive-feed.php
+msgid "No articles found in this section."
+msgstr ""
+
+#: patterns/search-results.php
+msgid "Search news and topics..."
+msgstr ""
+
+#: patterns/search-results.php
+msgid "Sorry, no articles matched your search. Please try another keyword."
+msgstr ""
+
+#: patterns/page-404.php
+msgid "404 — Page Not Found"
+msgstr ""
+
+#: patterns/page-404.php
+msgid "The article or page you are looking for could not be found. Try searching below."
+msgstr ""
+
+#: patterns/page-404.php
+msgid "Recent Articles"
+msgstr ""
+
+#: functions.php
+msgid "No matching articles found."
+msgstr ""
+
+#: functions.php
+msgid "Searching..."
+msgstr ""
+
+#: functions.php
+msgid "Follow Us"
+msgstr ""
+
+#: functions.php
+msgid "Toggle submenu"
+msgstr ""
+
+#: patterns/footer-newsroom.php
+msgid "Trusted Global Newsroom"
+msgstr ""
+
+#: patterns/footer-newsroom.php
+msgid "Quick Links"
+msgstr ""
+
+#: patterns/footer-newsroom.php
+msgid "Search Archive"
+msgstr ""
+
+#: patterns/footer-newsroom.php
+msgid "Find reports, investigations, and stories across all topics."
+msgstr ""
+
+#: patterns/footer-newsroom.php
+msgid "Search archive..."
+msgstr ""
+
+#: patterns/footer-newsroom.php
+msgid "— All rights reserved."
+msgstr ""
+
+#: patterns/footer-newsroom.php
+msgid "Back to Top ↑"
+msgstr ""

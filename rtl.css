@@ -1,0 +1,67 @@
+/*
+ * RTL (Right-to-Left) Stylesheet for News Block Theme
+ */
+
+.news-trending-numbered .wp-block-post {
+	padding-left: 0;
+	padding-right: 2.25rem;
+}
+
+.news-trending-numbered .wp-block-post::before {
+	left: auto;
+	right: 0;
+}
+
+.news-live-search-results {
+	right: auto;
+	left: 0;
+}
+
+.wp-block-navigation .wp-block-navigation__submenu-container .wp-block-navigation__submenu-container,
+.wp-block-navigation:not(.has-background) .wp-block-navigation__submenu-container .wp-block-navigation__submenu-container {
+	border-left: 1px solid var(--wp--preset--color--border) !important;
+	border-right: 3px solid var(--wp--preset--color--primary) !important;
+	border-radius: 8px 0 0 8px !important;
+	margin-left: 0;
+	margin-right: 0.25rem;
+}
+
+.wp-block-navigation .wp-block-navigation__submenu-container .wp-block-navigation-item.has-child > .wp-block-navigation__submenu-icon {
+	margin-right: 0;
+	margin-left: 0.5rem;
+	transform: rotate(90deg);
+}
+
+/* Breaking news marquee RTL direction */
+.news-breaking-track {
+	animation-name: news-marquee-rtl;
+}
+
+.news-breaking-track .wp-block-post + .wp-block-post::before {
+	margin-right: 0;
+	margin-left: 2rem;
+}
+
+@keyframes news-marquee-rtl {
+	0% {
+		transform: translateX(-100%);
+	}
+	100% {
+		transform: translateX(100%);
+	}
+}
+
+/* Mobile Navigation Drawer RTL alignment */
+.wp-block-navigation__responsive-container.is-menu-open .wp-block-navigation__container,
+.wp-block-navigation__responsive-container.is-menu-open .wp-block-navigation-item,
+.wp-block-navigation__responsive-container.is-menu-open .wp-block-navigation-item__content {
+	text-align: right !important;
+}
+
+.wp-block-navigation__responsive-container.is-menu-open .wp-block-navigation__submenu-container,
+.wp-block-navigation__responsive-container.is-menu-open .wp-block-navigation__submenu-container .wp-block-navigation__submenu-container {
+	border-left: none !important;
+	border-right: 1px solid var(--wp--preset--color--border) !important;
+	margin: 0.15rem 0.5rem 0.5rem 0 !important;
+	padding: 0 0.85rem 0 0 !important;
+}

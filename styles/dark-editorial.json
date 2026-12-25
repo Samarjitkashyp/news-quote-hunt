@@ -1,0 +1,21 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"title": "Dark Newsroom",
+	"settings": {
+		"color": {
+			"palette": [
+				{ "slug": "base", "color": "#0f1419", "name": "Base (Dark Canvas)" },
+				{ "slug": "surface", "color": "#182028", "name": "Surface (Card Dark)" },
+				{ "slug": "surface-alt", "color": "#090c10", "name": "Deepest Dark" },
+				{ "slug": "surface-card-dark", "color": "#161d26", "name": "Dark Card" },
+				{ "slug": "contrast", "color": "#f3f4f6", "name": "Contrast (Crisp White)" },
+				{ "slug": "muted", "color": "#9ca3af", "name": "Muted Metadata" },
+				{ "slug": "border", "color": "#2b3542", "name": "Hairline Border" },
+				{ "slug": "primary", "color": "#ef4444", "name": "Primary (Bright Crimson)" },
+				{ "slug": "primary-dark", "color": "#dc2626", "name": "Primary Dark" },
+				{ "slug": "accent", "color": "#38bdf8", "name": "Accent (Sky Blue)" }
+			]
+		}
+	}
+}
